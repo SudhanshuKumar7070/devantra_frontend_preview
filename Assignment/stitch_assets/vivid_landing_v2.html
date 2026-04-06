@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MONOLITH | Architectural Precision</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#303030",
+                    "on-tertiary-fixed-variant": "#e5e2e1",
+                    "on-primary-fixed-variant": "#ffdbd0",
+                    "on-surface-variant": "#474747",
+                    "on-secondary-fixed-variant": "#3b3b3b",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-tint": "#ad3300",
+                    "surface-variant": "#e2e2e2",
+                    "primary-fixed": "#ad3300",
+                    "on-secondary-fixed": "#1b1b1b",
+                    "on-primary-fixed": "#ffffff",
+                    "on-background": "#1b1b1b",
+                    "outline-variant": "#c6c6c6",
+                    "secondary-container": "#d4d4d4",
+                    "surface-dim": "#dadada",
+                    "tertiary": "#3c3b3b",
+                    "on-tertiary-container": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface": "#f9f9f9",
+                    "on-secondary": "#ffffff",
+                    "primary-container": "#711e00",
+                    "surface-container": "#eeeeee",
+                    "outline": "#777777",
+                    "surface-container-highest": "#e2e2e2",
+                    "tertiary-fixed-dim": "#474746",
+                    "background": "#f9f9f9",
+                    "inverse-primary": "#ffb59e",
+                    "on-primary-container": "#ffffff",
+                    "surface-container-low": "#f3f3f3",
+                    "on-surface": "#1b1b1b",
+                    "primary-fixed-dim": "#842500",
+                    "surface-bright": "#f9f9f9",
+                    "inverse-on-surface": "#f1f1f1",
+                    "secondary-fixed": "#c6c6c6",
+                    "on-primary": "#ffdbd0",
+                    "secondary-fixed-dim": "#ababab",
+                    "secondary": "#5e5e5e",
+                    "primary": "#000000",
+                    "surface-container-high": "#e8e8e8",
+                    "on-error-container": "#410002",
+                    "tertiary-fixed": "#5f5e5e",
+                    "on-tertiary": "#e5e2e1",
+                    "tertiary-container": "#757474",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#ffffff",
+                    "on-secondary-container": "#1b1b1b",
+                    "error": "#ba1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope", "sans-serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .magnetic-effect:hover {
+            transform: translate(var(--mx, 0), var(--my, 0));
+        }
+        .no-line-rule { border: none !important; }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 glass-nav shadow-[0_20px_40px_rgba(0,0,0,0.04)] no-line-rule">
+<div class="flex justify-between items-center px-6 md:px-12 py-6 max-w-[1920px] mx-auto">
+<div class="text-2xl font-black tracking-tighter text-black dark:text-white cursor-pointer">
+                MONOLITH
+            </div>
+<div class="hidden md:flex items-center space-x-12">
+<a class="font-headline tracking-tight text-body-large text-[#ad3300] font-bold border-b-2 border-[#ad3300] pb-1 hover:scale-105 transition-all duration-300 cursor-pointer" href="#">Gallery</a>
+<a class="font-headline tracking-tight text-body-large text-black opacity-80 hover:scale-105 hover:text-[#ad3300] transition-all duration-300 cursor-pointer" href="#">Philosophy</a>
+<a class="font-headline tracking-tight text-body-large text-black opacity-80 hover:scale-105 hover:text-[#ad3300] transition-all duration-300 cursor-pointer" href="#">Studio</a>
+<a class="font-headline tracking-tight text-body-large text-black opacity-80 hover:scale-105 hover:text-[#ad3300] transition-all duration-300 cursor-pointer" href="#">Archives</a>
+</div>
+<button class="bg-primary-fixed text-on-primary-fixed px-8 py-3 rounded-full font-headline font-bold text-sm uppercase tracking-widest hover:scale-105 transition-transform duration-300 magnetic-effect">
+                Inquire
+            </button>
+</div>
+</nav>
+<main class="pt-32">
+<!-- Hero Section: Architectural Precision -->
+<section class="px-6 md:px-12 mb-32 max-w-[1920px] mx-auto">
+<div class="grid grid-cols-12 gap-8 items-end">
+<div class="col-span-12 lg:col-span-8">
+<h1 class="text-[clamp(3rem,8vw,7rem)] font-black leading-[0.9] tracking-tighter mb-12">
+                        ARCHITECTURAL <br/>
+<span class="text-primary-fixed">PRECISION</span> IN <br/>
+                        DIGITAL FORM.
+                    </h1>
+</div>
+<div class="col-span-12 lg:col-span-4 pb-4">
+<p class="text-body-large text-on-surface-variant leading-relaxed mb-8 max-w-md">
+                        We carve digital ecosystems from light and shadow, merging structural integrity with avant-garde aesthetics to redefine the software landscape.
+                    </p>
+<div class="flex items-center gap-4">
+<span class="w-12 h-[2px] bg-primary-fixed"></span>
+<span class="font-label text-label-small uppercase tracking-[0.2em] font-bold">Innovation Consulting</span>
+</div>
+</div>
+</div>
+<!-- Hero Image: The Monolith -->
+<div class="mt-20 relative aspect-[21/9] overflow-hidden group">
+<img class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:scale-105 group-hover:grayscale-0" data-alt="Ultra-modern brutalist concrete skyscraper reflecting a deep orange sunset against a clear dark sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBy_dU6p6KmWWRD6KY5Q2UmdFToI9KncHkFbmEx0oUEFBCoeH20qk7rW4gnxkd7mrMPGN23ccWjPptek-9Un7iIfHsO9J2LCiHcFwCwspepQU96yRUZxJMmgh0JksKElALOgMDC7DGmchl_p72EwhgNsnC-WPnio5FVcN0O6JB-SSe_Fc8VcDNtxXPMax6RWep_YaOQR27w1oPSFfkbK0ngqqnJZ4XFaOoiXpHYVoiv-z0BsjFr2A2SLRtvBJQYHItiG7LvmPr9Tis-"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500"></div>
+<div class="absolute bottom-12 left-12">
+<div class="bg-white/10 backdrop-blur-md p-8 inline-block">
+<p class="font-label text-label-small text-white uppercase tracking-[0.3em]">Project Ref: 001-ALPHA</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid: Core Capabilities -->
+<section class="bg-surface-container-low py-32">
+<div class="px-6 md:px-12 max-w-[1920px] mx-auto">
+<div class="flex justify-between items-baseline mb-20">
+<h2 class="text-4xl font-black tracking-tighter">THE BLUEPRINT</h2>
+<span class="font-label text-label-small uppercase tracking-[0.2em] opacity-40">Core Capabilities</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-8 h-full md:h-[800px]">
+<!-- Large Feature -->
+<div class="md:col-span-2 md:row-span-2 bg-white p-12 flex flex-col justify-between group hover:bg-primary-fixed transition-colors duration-500">
+<div>
+<span class="material-symbols-outlined text-4xl mb-8 group-hover:text-white transition-colors">architecture</span>
+<h3 class="text-3xl font-bold mb-6 group-hover:text-white transition-colors">Software Architecture</h3>
+<p class="text-on-surface-variant group-hover:text-white/80 transition-colors leading-relaxed">
+                                Designing robust, scalable foundations that support the weight of global operations while maintaining peak performance.
+                            </p>
+</div>
+<div class="overflow-hidden aspect-video mt-8">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" data-alt="Microchip circuitry illuminated with glowing orange light on a dark obsidian surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFpuy1PyV0_k-HInZbgKA9bXoQqH2V3TE0o560Qr6BGKeFLxQKh_3ngmtsqH0xjsGiHjXjXGCkEtCc0jjMWnwq8z6MP6pHzyJYE0E0TJcNwXet77slq89qwp8ShAsNq9dPATBHMQDWexBPAG9b7eEjNyng9fxrMUy_Dr4TlywUnz7pESW4bzjGhrcr5ZhjEbWltaVND4il5nm-amxFnYlbPLmTozaIKIb8JuKmuIGzYfZLuKbhzYEHKv0CKkbGXouXHkXHXyFxSa1M"/>
+</div>
+</div>
+<!-- Medium Feature 1 -->
+<div class="md:col-span-2 bg-surface-container-highest p-12 flex items-center gap-8 group cursor-pointer overflow-hidden">
+<div class="w-1/2">
+<h3 class="text-2xl font-bold mb-4">Spatial UI Design</h3>
+<p class="text-on-surface-variant text-sm">Three-dimensional interaction models for the next generation of computing.</p>
+</div>
+<div class="w-1/2 h-full">
+<img class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-110" data-alt="Abstract 3D glass spheres floating in a void with volumetric lighting and orange refractions" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs-jfrrV9QswcGG7jlJBxQU44ssDouEzn_njS09MBDwlV44FiknzycYDk8FIu3T8Axm8PcDLxKoDuTfOP7jP3mSIrTxHXdLta0D4zPVfCgHRuBcCHIDnOxmEDmzkniJYktJyWiLKuNAqeoyr-zHAWWkLfyvY91wjMzbkmVwzBnrTYEiNZRQ-W-2IN4cL10rvHfGpSiv4QXpvdGwHsHLdcA9LfSSodygR8WXl0VI0XUnPneRo4KoWmUQ-oN9F2bQJMIKVF2XHyx_D1p"/>
+</div>
+</div>
+<!-- Small Feature 1 -->
+<div class="bg-black p-8 text-white flex flex-col justify-center items-center text-center group">
+<span class="material-symbols-outlined text-primary-fixed text-4xl mb-4 group-hover:scale-125 transition-transform duration-500">query_stats</span>
+<h3 class="text-lg font-bold mb-2">Predictive Modeling</h3>
+<p class="text-white/60 text-xs uppercase tracking-widest">Anticipate. Evolve.</p>
+</div>
+<!-- Small Feature 2 -->
+<div class="bg-white p-8 flex flex-col justify-center items-center text-center border-l-4 border-primary-fixed">
+<span class="material-symbols-outlined text-4xl mb-4">lightbulb</span>
+<h3 class="text-lg font-bold mb-2 text-black">Innovation Strategy</h3>
+<p class="text-black/60 text-xs uppercase tracking-widest">Consulting &amp; Vision</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-32 px-6 md:px-12 max-w-[1920px] mx-auto">
+<div class="mb-24 ml-auto max-w-2xl text-right">
+<h2 class="text-5xl font-black tracking-tighter mb-8 italic">AESTHETIC <br/>UTILITY.</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed">
+                    Our archives showcase the intersection of brutalist digital design and fluid user experience. Every pixel is a calculated decision in the pursuit of perfection.
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-1">
+<div class="aspect-[3/4] overflow-hidden group relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000 group-hover:scale-110" data-alt="Minimalist modern interior with clean lines and high contrast lighting, featuring a single orange designer chair" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlkaxnZNnEA2LCRjWP6j6tRhcNf2ASPVd89d2hhNwoipbe_wV0E2WiHQHz9qcb2juAtUm_5IbvjtpeCygxpRqkLjeHjryGXEvdn6F5nV-gmQcInIm2ILYZgrO5hbKyYHaxTXGVA4In4OXKWSW1r-sBlOSpCsj0u1DOT4RHZNZmmstDg6Asnxdq0AUyONyiqIuKFY-Jr-f9wZ9AARGOONgSk4gX-CHcitPGbLvIK8IimDfhw1ImJCcgEaNDFDzBNfZncsq2HwBx4DWd"/>
+<div class="absolute inset-0 bg-primary-fixed/0 group-hover:bg-primary-fixed/10 transition-colors duration-500"></div>
+</div>
+<div class="aspect-[3/4] overflow-hidden group relative translate-y-12">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000 group-hover:scale-110" data-alt="Close up of high-end server rack with glowing orange LEDs and sleek dark metal housing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBa_AsRXq5pijAyk5pdlXhdbgETAcaxcggbw8sn4N7yOMP4D_H2UTqeUfmqxHjfyUvvlLraFnyXhtzmKJj9Kt7IV-9RtWMD-3tD5O0PDA51vOcoFnAvAw4xfRIKYfYA5ceTGJAR_m49Gm0gAl6878FDWvijzhBeb5ENA6Ut7PzXkY2hDudfSqdD_ks8Ouj9_JyRzli5OQe-H_wjkvfM0KD1zLs0L1njuImM_OLaPyWJP6WmHbXtjFdM2Ys6WmtpueE0HG_7oZPHOd5Q"/>
+<div class="absolute inset-0 bg-primary-fixed/0 group-hover:bg-primary-fixed/10 transition-colors duration-500"></div>
+</div>
+<div class="aspect-[3/4] overflow-hidden group relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000 group-hover:scale-110" data-alt="Abstract visualization of data flowing as geometric lines in a dark space with orange highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYu51AvmN9eoQR2WdL0hArTEP7paqm8h_KnO2lyyHYNtFbIRBSZvpRtDRvz_D2lkuPOlHQd1PvkWmWhqxDiiKE5GG_NOwWO5K42e7mJOy0K95tX3-B1yY8jxkkFkMqNVBujzJH94m5tIcmMSO25QYSTjWc6R75IJ-FsN5oNOJr1F8M-npE4g-_aRFWC-TjZioBfu3gwMY5Yv_xAoR9ZK1LxwZFF4Bo02K1TCLoKIE6v2J9dZALvrgdTcgO11-dXeXGuwwaOnq53tBA"/>
+<div class="absolute inset-0 bg-primary-fixed/0 group-hover:bg-primary-fixed/10 transition-colors duration-500"></div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-48 bg-black text-white overflow-hidden relative">
+<div class="absolute top-0 right-0 w-1/3 h-full bg-primary-fixed/10 blur-[120px] rounded-full"></div>
+<div class="px-6 md:px-12 max-w-[1920px] mx-auto text-center relative z-10">
+<h2 class="text-[clamp(2.5rem,6vw,5rem)] font-black tracking-tighter mb-16 uppercase leading-none">
+                    Construct Your <br/>Digital Monolith.
+                </h2>
+<div class="flex flex-col md:flex-row justify-center items-center gap-8">
+<button class="group relative px-12 py-6 bg-primary-fixed text-white font-bold text-lg uppercase tracking-widest rounded-full overflow-hidden transition-all hover:scale-110 active:scale-95 magnetic-effect">
+<span class="relative z-10">Start The Build</span>
+<div class="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-500"></div>
+</button>
+<button class="px-12 py-6 text-white font-bold text-lg uppercase tracking-widest border border-white/20 rounded-full hover:bg-white hover:text-black transition-all duration-300">
+                        View Dossier
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-24 pb-12 bg-[#f3f3f3] dark:bg-[#1b1b1b] tonal-layering surface-container-low">
+<div class="grid grid-cols-12 gap-8 px-12 max-w-[1920px] mx-auto">
+<div class="col-span-12 lg:col-span-6">
+<div class="text-4xl font-black text-black dark:text-white mb-8">MONOLITH</div>
+<p class="max-w-md font-body text-label-small uppercase tracking-[0.1em] opacity-60 mb-12">
+                    Architectural precision applied to the digital realm. We build lasting foundations for the visionaries of tomorrow.
+                </p>
+<div class="flex space-x-8">
+<a class="font-label text-label-small uppercase tracking-[0.1em] text-black dark:text-white opacity-60 hover:opacity-100 hover:text-[#ad3300] transition-opacity" href="#">Instagram</a>
+<a class="font-label text-label-small uppercase tracking-[0.1em] text-black dark:text-white opacity-60 hover:opacity-100 hover:text-[#ad3300] transition-opacity" href="#">LinkedIn</a>
+</div>
+</div>
+<div class="col-span-6 lg:col-span-3">
+<h4 class="font-bold mb-6 text-sm uppercase tracking-widest">Office</h4>
+<address class="not-italic font-label text-label-small uppercase tracking-[0.1em] opacity-60 space-y-2">
+<p>888 Brutalist Ave.</p>
+<p>Concrete District</p>
+<p>Digital City, 90210</p>
+</address>
+</div>
+<div class="col-span-6 lg:col-span-3">
+<h4 class="font-bold mb-6 text-sm uppercase tracking-widest">Inquiries</h4>
+<div class="font-label text-label-small uppercase tracking-[0.1em] opacity-60 space-y-2">
+<a class="block hover:text-[#ad3300] transition-colors" href="mailto:build@monolith.com">build@monolith.com</a>
+<p>+1 800 MONOLITH</p>
+</div>
+</div>
+<div class="col-span-12 mt-20 pt-8 border-t border-black/5 dark:border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-label text-label-small uppercase tracking-[0.1em] opacity-40">© 2024 THE MONOLITH. ARCHITECTURAL PRECISION.</p>
+<div class="flex space-x-8">
+<a class="font-label text-label-small uppercase tracking-[0.1em] opacity-40 hover:opacity-100 transition-opacity" href="#">Terms</a>
+<a class="font-label text-label-small uppercase tracking-[0.1em] opacity-40 hover:opacity-100 transition-opacity" href="#">Privacy</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Simple Magnetic Effect implementation
+        document.querySelectorAll('.magnetic-effect').forEach(btn => {
+            btn.addEventListener('mousemove', e => {
+                const rect = btn.getBoundingClientRect();
+                const x = e.clientX - rect.left - rect.width / 2;
+                const y = e.clientY - rect.top - rect.height / 2;
+                btn.style.setProperty('--mx', `${x * 0.3}px`);
+                btn.style.setProperty('--my', `${y * 0.3}px`);
+                btn.style.transform = `translate(${x * 0.3}px, ${y * 0.3}px)`;
+            });
+            btn.addEventListener('mouseleave', () => {
+                btn.style.transform = `translate(0px, 0px)`;
+            });
+        });
+
+        // Tonal shift separation for elements that don't have direct bg classes
+        document.querySelectorAll('section:nth-child(even)').forEach(section => {
+            if (!section.classList.contains('bg-surface-container-low') && !section.classList.contains('bg-black')) {
+                section.classList.add('bg-surface');
+            }
+        });
+    </script>
+</body></html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DEVANTRA | Engineering Global Excellence</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Manrope:wght@200;400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "surface-container-low": "#f3f3f4",
+                    "on-primary": "#e2e2e2",
+                    "surface-bright": "#f9f9f9",
+                    "on-primary-container": "#ffffff",
+                    "inverse-surface": "#2f3131",
+                    "on-tertiary": "#e4e2e1",
+                    "secondary-fixed": "#c8c6c5",
+                    "on-error-container": "#410002",
+                    "secondary-container": "#d6d4d3",
+                    "error-container": "#ffdad6",
+                    "on-background": "#1a1c1c",
+                    "primary": "#000000",
+                    "primary-fixed": "#5e5e5e",
+                    "outline": "#777777",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-tertiary-fixed-variant": "#e4e2e1",
+                    "surface-tint": "#5e5e5e",
+                    "surface-container-high": "#e8e8e8",
+                    "outline-variant": "#c6c6c6",
+                    "primary-container": "#3b3b3b",
+                    "inverse-primary": "#c6c6c6",
+                    "on-secondary-container": "#1c1b1b",
+                    "tertiary-fixed-dim": "#474747",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#757474",
+                    "on-surface": "#1a1c1c",
+                    "surface-variant": "#e2e2e2",
+                    "on-surface-variant": "#474747",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "surface-container": "#eeeeee",
+                    "tertiary": "#3b3b3b",
+                    "on-secondary-fixed-variant": "#3c3b3b",
+                    "tertiary-fixed": "#5f5e5e",
+                    "primary-fixed-dim": "#474747",
+                    "inverse-on-surface": "#f0f1f1",
+                    "on-tertiary-container": "#ffffff",
+                    "surface-dim": "#dadada",
+                    "secondary-fixed-dim": "#adabaa",
+                    "secondary": "#5f5e5e",
+                    "background": "#f9f9f9",
+                    "on-primary-fixed-variant": "#e2e2e2",
+                    "on-primary-fixed": "#ffffff",
+                    "surface": "#f9f9f9",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-underline {
+            position: relative;
+            text-decoration: none;
+        }
+        .editorial-underline::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 1px;
+            bottom: -4px;
+            left: 0;
+            background-color: currentColor;
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+            transform-origin: bottom right;
+        }
+        .editorial-underline:hover::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-black/80 backdrop-blur-xl">
+<div class="flex justify-between items-center px-12 py-6 w-full max-w-screen-2xl mx-auto">
+<a class="text-2xl font-bold tracking-tighter text-black dark:text-white font-headline" href="#">DEVANTRA</a>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-black dark:text-white font-semibold border-b border-black dark:border-white font-manrope font-light tracking-tight transition-colors duration-300" href="#collaborators">Collaborators</a>
+<a class="text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white transition-colors duration-300 font-manrope font-light tracking-tight" href="#clients">Clients</a>
+<a class="text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white transition-colors duration-300 font-manrope font-light tracking-tight" href="#testimonials">Testimonials</a>
+<a class="text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white transition-colors duration-300 font-manrope font-light tracking-tight" href="#portfolio">Portfolio</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-2.5 text-sm font-medium transition-all duration-300 hover:bg-primary-container rounded-md">
+                Inquire
+            </button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-end px-12 pb-32 pt-40 bg-surface overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover grayscale opacity-10" data-alt="monochromatic low angle shot of brutalist concrete building with sharp geometric shadows and clear sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAX0fUX8J0IHHw0EtUJfnoAFbF7GxJOJsSOqxsDGOCCvyEQP0L1v-eLHH1l9Gm3OW7b-s3Gjc33EXKwyMP79_GFrKhuDPcEPdr0Ilvdp51lJRsDTwU231vNNZnwYBtiSTf0L0M7JAzc2AxJdXE0JYil1WTDnXHleG0Ou91C_dBm-uFl6nCs0N64YxmpckXtcUbb6kDVT9usY22dgjhA0WKMz3H3Cu4x3qX4wMW2FzI2yOg4lzWO7O4VCWh8IhEkNIZ-6Qbvqy-u-NXA"/>
+</div>
+<div class="relative z-10 w-full max-w-screen-2xl mx-auto">
+<div class="max-w-4xl">
+<h1 class="text-7xl md:text-9xl font-headline font-extrabold tracking-tighter text-primary leading-[0.85] mb-8">
+                        Engineering<br/>Global<br/>Excellence.
+                    </h1>
+<p class="text-xl md:text-2xl text-on-surface-variant font-light max-w-2xl leading-relaxed">
+                        A collaborative ecosystem where high-precision engineering meets radical innovation. We design the frameworks that sustain the future of industry.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Collaborators Section -->
+<section class="py-32 px-12 bg-surface-container-low" id="collaborators">
+<div class="max-w-screen-2xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-24 gap-8">
+<h2 class="text-5xl font-headline font-bold tracking-tight text-primary">Collaborators</h2>
+<p class="text-on-surface-variant max-w-md text-right font-light">The multidisciplinary minds steering our global initiatives.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-12 gap-y-24">
+<!-- Collaborator 1 -->
+<div class="group">
+<div class="aspect-[4/5] overflow-hidden mb-6">
+<img class="w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105" data-alt="dramatic high-contrast black and white studio portrait of a man in professional attire with sharp lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSD4vIz4gqagrFNIwn4S5nAXWaNyfi5gxXYlTYvrhfpNLL0vEYtE0l1sxr4nX7ojQygYtCKlSS-TtH0xSuR2Pi4DiCMXVf1Kf3B8mvKu_WT1spgDx2RCSvvMPWgP9gz52g4vBu-_v6pzrw9Nqa8-aTSY_C3QrdXlkY9ftzaZj4RzuV_Zcx8X8z1xCwxDkjQ1aVsHFG409aAyJFD-Q6YjUVQ1rO87P6xyjlYGYckRHXcef0Y427jglY_SyZr_6WPBXIhxAi2j6SJtw2"/>
+</div>
+<h3 class="text-xl font-headline font-semibold mb-1">Marcus Thorne</h3>
+<p class="text-sm uppercase tracking-widest text-on-surface-variant">Structural Engineer</p>
+</div>
+<!-- Collaborator 2 -->
+<div class="group lg:mt-16">
+<div class="aspect-[4/5] overflow-hidden mb-6">
+<img class="w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105" data-alt="minimalist black and white portrait of a woman looking directly at camera, soft lighting, professional setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXCF88mQi9XG_S6tWAWR4bX6E3MjyFvH7IV1ZdKgUC61NM3qCg9MfA1xdXtPbYlS1hAltdO4aqTElRJAMBeDrV44dFCLpAfi7tuUzpBXCW5M22WVrGkBKW_t_5WRFxewErUDqfUKvu6TWZLjpqzvruCUKT3mgdgqJL1D8COMjUbe_xiifdQn2sWGg_UoVQFQDujAK3LpiZ6zlE2GKLKrjpVb-XcdwY6mlWUpOoKwj7R8clnedkS3wk7gxlCbARN9gRRZubjZd3luO-"/>
+</div>
+<h3 class="text-xl font-headline font-semibold mb-1">Elena Vance</h3>
+<p class="text-sm uppercase tracking-widest text-on-surface-variant">UI Architect</p>
+</div>
+<!-- Collaborator 3 -->
+<div class="group">
+<div class="aspect-[4/5] overflow-hidden mb-6">
+<img class="w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105" data-alt="monochromatic portrait of a senior man with architectural blueprints in background, blurred focus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGMcD9OTxjPA_dPMVldfTAjrGDPv9MmkHmBQPgwUh_f4_z10gHIXQMRvlCaTtQYyGp76E9-SXoztXT4mtC31r65X86zTCwZeZ2A5a8j-qgujHb1aG8hVnJ2M1wrXFDi2f1In4eME6CpW4IPSyxujtPSwxQl6e1Dq51MgzvbTIg0mJX21e3PmxDlQvwT9ccZXqAZF9cLZFPjlpN4dEF4rW76505oVZsDtyGFwRc3oyxLpDUNqLyaIEx5nj6GslX_IpWfnEUd3oRNvVQ"/>
+</div>
+<h3 class="text-xl font-headline font-semibold mb-1">Julian Graves</h3>
+<p class="text-sm uppercase tracking-widest text-on-surface-variant">Systems Specialist</p>
+</div>
+<!-- Collaborator 4 -->
+<div class="group lg:mt-16">
+<div class="aspect-[4/5] overflow-hidden mb-6">
+<img class="w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105" data-alt="tight headshot of a woman in black turtleneck, dark background, cinematic monochrome lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA63PC4h2F-h3Oy7enUJLViACQrNCURUOtKXeecJg-qqfjGXZDSAK5cZ9CsDj7uR9Inp0uQEadFyBfy-pLeM-SGwDDta7-BMc86N_Yg0ZEtFhE39e0QDmzQvaoZOBvNbBw5yrLFyanCRNr5V6_x6ZQV4Y2G0WPSL8AdeQluIGDgZM25cPKf00HeMHnXYIqRyiScX9lVHrV993340XAKBBbEDd862_1we1g59hBNJpfQYEPlOO-GPJrkVNq2ITrqoN6hYKHitg66IJzZ"/>
+</div>
+<h3 class="text-xl font-headline font-semibold mb-1">Sasha Kross</h3>
+<p class="text-sm uppercase tracking-widest text-on-surface-variant">Creative Director</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Clients Section (Logo Wall) -->
+<section class="py-40 px-12 bg-white" id="clients">
+<div class="max-w-screen-2xl mx-auto">
+<div class="border-t border-outline-variant/20 pt-20">
+<span class="text-xs uppercase tracking-[0.3em] text-outline mb-12 block">Strategic Partnerships</span>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-16 items-center opacity-40 grayscale contrast-125">
+<div class="flex justify-center font-headline font-extrabold text-2xl tracking-tighter">APEX GLOBAL</div>
+<div class="flex justify-center font-headline font-extrabold text-2xl tracking-tighter">GLOBAL DYNAMICS</div>
+<div class="flex justify-center font-headline font-extrabold text-2xl tracking-tighter">PRISM ANALYTICS</div>
+<div class="flex justify-center font-headline font-extrabold text-2xl tracking-tighter">AXON CORP</div>
+<div class="flex justify-center font-headline font-extrabold text-2xl tracking-tighter">METRIK IND.</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Client Reviews (Testimonials) -->
+<section class="py-48 px-12 bg-surface" id="testimonials">
+<div class="max-w-screen-2xl mx-auto">
+<div class="space-y-48">
+<!-- Testimonial 1 -->
+<div class="max-w-5xl">
+<blockquote class="text-4xl md:text-6xl font-headline font-light leading-tight mb-12 italic text-primary">
+                            "Devantra doesn't just build systems; they craft digital monuments. Their approach to structural integrity in UI is unparalleled."
+                        </blockquote>
+<div class="flex items-center gap-6">
+<div class="w-12 h-[1px] bg-primary"></div>
+<div>
+<p class="font-headline font-bold text-lg">Jonathan Sterling</p>
+<p class="text-sm uppercase tracking-widest text-on-surface-variant">CEO, Apex Global</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="max-w-5xl ml-auto text-right">
+<blockquote class="text-4xl md:text-6xl font-headline font-light leading-tight mb-12 italic text-primary">
+                            "The precision with which they handle complex ecosystems is what makes them our only choice for global scalability."
+                        </blockquote>
+<div class="flex items-center gap-6 justify-end">
+<div>
+<p class="font-headline font-bold text-lg">Sarah Jenkins</p>
+<p class="text-sm uppercase tracking-widest text-on-surface-variant">CTO, Global Dynamics</p>
+</div>
+<div class="w-12 h-[1px] bg-primary"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Call to Action -->
+<section class="py-60 px-12 bg-primary text-on-primary">
+<div class="max-w-screen-2xl mx-auto text-center">
+<h2 class="text-5xl md:text-8xl font-headline font-extrabold tracking-tighter mb-16 max-w-5xl mx-auto leading-none">
+                    Partner with the Architects of the Future.
+                </h2>
+<a class="editorial-underline text-2xl font-headline tracking-tight inline-flex items-center gap-4" href="#">
+                    Begin Collaboration 
+                    <span class="material-symbols-outlined text-4xl">arrow_right_alt</span>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-neutral-100 dark:bg-neutral-900 w-full py-20 px-12">
+<div class="flex flex-col md:flex-row justify-between items-start w-full gap-8 max-w-screen-2xl mx-auto">
+<div class="space-y-4">
+<div class="font-bold text-black dark:text-white text-xl font-headline">DEVANTRA INNOVATIONS</div>
+<p class="text-neutral-500 font-manrope text-xs tracking-widest uppercase">© 2024 DEVANTRA INNOVATIONS. ALL RIGHTS RESERVED.</p>
+</div>
+<div class="flex flex-wrap gap-x-12 gap-y-4">
+<a class="font-manrope text-xs tracking-widest uppercase text-neutral-500 hover:text-black dark:hover:text-white underline underline-offset-4 transition-all duration-300" href="#">Privacy Policy</a>
+<a class="font-manrope text-xs tracking-widest uppercase text-neutral-500 hover:text-black dark:hover:text-white transition-all duration-300" href="#">Terms of Service</a>
+<a class="font-manrope text-xs tracking-widest uppercase text-neutral-500 hover:text-black dark:hover:text-white transition-all duration-300" href="#">LinkedIn</a>
+<a class="font-manrope text-xs tracking-widest uppercase text-neutral-500 hover:text-black dark:hover:text-white transition-all duration-300" href="#">Instagram</a>
+</div>
+</div>
+</footer>
+</body></html>

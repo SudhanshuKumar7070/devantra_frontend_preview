@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#5f5e5e",
+                        "surface-tint": "#5e5e5e",
+                        "secondary": "#5f5e5e",
+                        "on-tertiary": "#e4e2e1",
+                        "on-surface": "#1a1c1c",
+                        "tertiary-container": "#757474",
+                        "tertiary-fixed-dim": "#474747",
+                        "inverse-surface": "#2f3131",
+                        "background": "#f9f9f9",
+                        "surface-container": "#eeeeee",
+                        "secondary-container": "#d6d4d3",
+                        "on-primary-fixed-variant": "#e2e2e2",
+                        "surface-bright": "#f9f9f9",
+                        "on-tertiary-container": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f3f3f4",
+                        "outline-variant": "#c6c6c6",
+                        "primary-container": "#3b3b3b",
+                        "surface-container-high": "#e8e8e8",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#e2e2e2",
+                        "outline": "#777777",
+                        "surface": "#f9f9f9",
+                        "on-primary-container": "#ffffff",
+                        "surface-dim": "#dadada",
+                        "primary-fixed": "#5e5e5e",
+                        "primary-fixed-dim": "#474747",
+                        "secondary-fixed-dim": "#adabaa",
+                        "on-primary": "#e2e2e2",
+                        "on-surface-variant": "#474747",
+                        "inverse-on-surface": "#f0f1f1",
+                        "surface-variant": "#e2e2e2",
+                        "error-container": "#ffdad6",
+                        "inverse-primary": "#c6c6c6",
+                        "on-tertiary-fixed-variant": "#e4e2e1",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#410002",
+                        "on-primary-fixed": "#ffffff",
+                        "secondary-fixed": "#c8c6c5",
+                        "on-tertiary-fixed": "#ffffff",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "on-secondary-container": "#1c1b1b",
+                        "on-background": "#1a1c1c",
+                        "on-secondary-fixed-variant": "#3c3b3b",
+                        "primary": "#000000",
+                        "tertiary": "#3b3b3b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f9f9f9; line-height: 1.6; }
+        h1, h2, h3, h4 { font-family: 'Manrope', sans-serif; letter-spacing: -0.02em; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .soft-elevation {
+            box-shadow: 0 20px 40px rgba(0,0,0, 0.04);
+        }
+    </style>
+</head>
+<body class="text-on-surface antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-black/80 backdrop-blur-xl font-['Manrope'] antialiased tracking-tight">
+<div class="flex justify-between items-center px-12 py-8 max-w-[1920px] mx-auto w-full">
+<div class="text-xl font-bold tracking-tighter text-black dark:text-white">Devantra Innovations</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-black dark:text-white font-semibold border-b border-black dark:border-white transition-colors duration-300" href="#">Services</a>
+<a class="text-neutral-500 dark:text-neutral-400 font-medium hover:text-black dark:hover:text-white transition-colors duration-300" href="#">Case Studies</a>
+<a class="text-neutral-500 dark:text-neutral-400 font-medium hover:text-black dark:hover:text-white transition-colors duration-300" href="#">About</a>
+<a class="text-neutral-500 dark:text-neutral-400 font-medium hover:text-black dark:hover:text-white transition-colors duration-300" href="#">Insights</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-2.5 text-sm font-semibold hover:bg-primary-container transition-all duration-300">
+                Connect
+            </button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="min-h-screen flex flex-col justify-center px-12 pt-40 pb-24">
+<div class="max-w-[1400px] mx-auto w-full">
+<div class="mb-10 opacity-60">
+<span class="font-label text-xs uppercase tracking-[0.4em]">Digital Transformation / 2024</span>
+</div>
+<h1 class="text-[clamp(3rem,8vw,6.5rem)] font-bold leading-[0.95] mb-14 max-w-5xl">
+                    Architectural <br/> <span class="text-on-surface-variant">Precision</span> in Digital Form.
+                </h1>
+<div class="flex flex-col md:flex-row items-end justify-between gap-12">
+<p class="text-xl text-on-surface-variant max-w-xl font-body leading-[1.6]">
+                        We engineer monolithic digital experiences that redefine the boundary between aesthetics and performance. Devantra Innovations is where structural integrity meets artistic vision.
+                    </p>
+<div class="flex gap-4">
+<button class="px-10 py-5 bg-primary text-on-primary flex items-center gap-3 transition-all duration-300 hover:bg-primary-container">
+<span class="text-sm font-bold uppercase tracking-widest">Start a Project</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-28 w-full h-[650px] bg-surface-container overflow-hidden group">
+<img class="w-full h-full object-cover grayscale brightness-90 group-hover:scale-105 transition-transform duration-1000" data-alt="monolithic minimalist concrete architecture with dramatic sunlight and shadows, clean lines and expansive void space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWjVJf7N44B4rOa_6IjQbSmckGrUqlvJCYtxQ7E1BCjzz3HD-s78kfvsDmo0ok-VNloHpI-wPwtmWfUBvVRKF0iVFI8f7sT1sngBoGOeVmq1YI-2QMONPGilTqxHmc_LiAW7jsW8sJkjUxyyzyclAhk9tIEE6ghENYZbNk5dSiTEAZEmBYkhvHk9HiO8jKLFiVtk6QqerP1xEDeQNNWDMd4yWSsOcG8s2H9638f3LLe04Pt1CU-B_uZKgxiUq5cIV24eVS_FcWzOOq"/>
+</div>
+</section>
+<!-- Services Section: Asymmetric Bento Grid -->
+<section class="py-40 px-12 bg-surface">
+<div class="max-w-[1400px] mx-auto w-full">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-px bg-outline-variant/10 border border-outline-variant/10">
+<!-- Service 01 -->
+<div class="md:col-span-7 p-20 bg-surface-container-lowest transition-colors duration-300 hover:bg-surface-container-low group">
+<span class="text-xs font-label tracking-widest text-outline mb-12 block">01 / CAPABILITIES</span>
+<h3 class="text-4xl font-headline font-bold mb-8 group-hover:translate-x-2 transition-transform duration-300">Software Architecture</h3>
+<p class="text-on-surface-variant max-w-md leading-[1.6]">
+                            Robust backend systems designed for scalability and fault tolerance. We build foundations that support massive growth without compromising on speed.
+                        </p>
+</div>
+<!-- Service 02 -->
+<div class="md:col-span-5 p-20 bg-surface-container-low transition-colors duration-300 hover:bg-surface-container group">
+<span class="text-xs font-label tracking-widest text-outline mb-12 block">02 / INTERFACE</span>
+<h3 class="text-4xl font-headline font-bold mb-8 group-hover:translate-x-2 transition-transform duration-300">Spatial UI Design</h3>
+<p class="text-on-surface-variant leading-[1.6]">
+                            Interfaces that respect the user's focus. Minimalist, intentional, and perfectly balanced.
+                        </p>
+</div>
+<!-- Service 03 -->
+<div class="md:col-span-5 p-20 bg-surface-container transition-colors duration-300 hover:bg-surface-container-high group">
+<span class="text-xs font-label tracking-widest text-outline mb-12 block">03 / INTELLIGENCE</span>
+<h3 class="text-4xl font-headline font-bold mb-8 group-hover:translate-x-2 transition-transform duration-300">Predictive Modeling</h3>
+<p class="text-on-surface-variant leading-[1.6]">
+                            Leveraging advanced algorithms to anticipate market shifts and user needs before they materialize.
+                        </p>
+</div>
+<!-- Service 04 -->
+<div class="md:col-span-7 p-20 bg-surface-container-lowest transition-colors duration-300 hover:bg-surface-container-low group">
+<span class="text-xs font-label tracking-widest text-outline mb-12 block">04 / STRATEGY</span>
+<h3 class="text-4xl font-headline font-bold mb-8 group-hover:translate-x-2 transition-transform duration-300">Innovation Consulting</h3>
+<p class="text-on-surface-variant max-w-md leading-[1.6]">
+                            Navigating the complex landscape of emerging technologies to find the specific path that yields maximum competitive advantage.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery / Featured Insight -->
+<section class="py-40 px-12">
+<div class="max-w-[1400px] mx-auto w-full grid grid-cols-1 lg:grid-cols-2 gap-32 items-center">
+<div class="relative">
+<div class="bg-surface-container-high w-full aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="abstract close-up of dark brushed metal surfaces with sharp geometric edges and subtle reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhRrvKpEWEykodQF5FE9Y-6ePyp0mzIBCWpxlfc0r8oo5o8Xo936BlsWRi6GXnQQ4FB9TjR-_ltDoQErm7USBSXTQs2bITjTt1CTeEWwRReeicxRJXJAODA8sqzpM_Op42VafpB7_EN6IvAqb-AT_mt18E_9DOVCbV9JbqSZjZYKtjn-c-0_4hDP38XO2--M_ar0Im1IC_8M-9Ak2Q-gN91yzwCcJYezJRJwQ0XrDKkHCvAvTHdbILwjXJRp8PFftsr_V0Ae7uZqpY"/>
+</div>
+<div class="absolute -bottom-12 -right-12 p-14 bg-primary text-on-primary max-w-xs hidden md:block soft-elevation">
+<p class="text-sm font-label uppercase tracking-widest mb-6">Latest Insights</p>
+<h4 class="text-xl font-medium font-headline mb-8">The Future of Monolithic Design Systems</h4>
+<a class="text-xs font-bold uppercase tracking-widest underline underline-offset-[12px]" href="#">Read Perspective</a>
+</div>
+</div>
+<div class="lg:pl-16">
+<h2 class="text-5xl font-bold font-headline mb-12 tracking-tighter">Beyond the Surface.</h2>
+<p class="text-xl text-on-surface-variant leading-[1.6] mb-12">
+                        Innovation is not just about the new; it's about the enduring. At Devantra, we reject the disposable nature of modern tech in favor of lasting digital artifacts.
+                    </p>
+<div class="space-y-16 mt-20">
+<div class="flex items-start gap-10">
+<span class="text-4xl font-black text-outline/20">01</span>
+<div>
+<h4 class="text-lg font-medium mb-3">Immutable Quality</h4>
+<p class="text-on-surface-variant text-sm leading-[1.6]">Every line of code is reviewed for long-term maintainability and performance efficiency.</p>
+</div>
+</div>
+<div class="flex items-start gap-10">
+<span class="text-4xl font-black text-outline/20">02</span>
+<div>
+<h4 class="text-lg font-medium mb-3">Adaptive Resilience</h4>
+<p class="text-on-surface-variant text-sm leading-[1.6]">Our systems are built to evolve, absorbing new technologies without structural failure.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-48 px-12 bg-black text-white text-center">
+<div class="max-w-4xl mx-auto">
+<h2 class="text-6xl font-bold font-headline mb-14 tracking-tighter">Ready to Build the Future?</h2>
+<p class="text-neutral-400 text-xl mb-20 max-w-2xl mx-auto font-body leading-[1.6]">
+                    Contact our studio to discuss how architectural precision can elevate your digital ecosystem.
+                </p>
+<div class="flex flex-col md:flex-row justify-center items-center gap-10">
+<a class="text-2xl font-headline font-bold border-b-2 border-white/20 pb-3 hover:border-white transition-all duration-300" href="mailto:studio@devantra.com">
+                        studio@devantra.com
+                    </a>
+<span class="text-neutral-600 hidden md:inline text-2xl">/</span>
+<a class="text-2xl font-headline font-bold border-b-2 border-white/20 pb-3 hover:border-white transition-all duration-300" href="#">
+                        Schedule a Deep Dive
+                    </a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-24 bg-neutral-100 dark:bg-neutral-900 font-['Inter'] text-sm tracking-wide">
+<div class="flex flex-col md:flex-row justify-between items-end px-12 w-full max-w-[1920px] mx-auto">
+<div class="flex flex-col gap-10 w-full md:w-auto">
+<div class="font-['Manrope'] font-black uppercase text-xs tracking-widest text-black dark:text-white">
+                    Devantra Innovations
+                </div>
+<div class="text-neutral-500 dark:text-neutral-400 max-w-xs leading-[1.6]">
+                    © 2024 Devantra Innovations. Architectural precision in digital form.
+                </div>
+</div>
+<div class="flex flex-wrap gap-12 mt-16 md:mt-0">
+<a class="text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white hover:underline transition-all duration-300" href="#">Privacy Policy</a>
+<a class="text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white hover:underline transition-all duration-300" href="#">Terms of Service</a>
+<a class="text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white hover:underline transition-all duration-300" href="#">LinkedIn</a>
+<a class="text-black dark:text-white font-bold underline underline-offset-8 hover:text-black dark:hover:text-white transition-all duration-300" href="#">Studio</a>
+</div>
+</div>
+</footer>
+</body></html>

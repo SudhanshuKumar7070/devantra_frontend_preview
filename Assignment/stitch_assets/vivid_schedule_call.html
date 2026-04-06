@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#303030",
+                    "on-tertiary-fixed-variant": "#e5e2e1",
+                    "on-primary-fixed-variant": "#ffdbd0",
+                    "on-surface-variant": "#474747",
+                    "on-secondary-fixed-variant": "#3b3b3b",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-tint": "#ad3300",
+                    "surface-variant": "#e2e2e2",
+                    "primary-fixed": "#ad3300",
+                    "on-secondary-fixed": "#1b1b1b",
+                    "on-primary-fixed": "#ffffff",
+                    "on-background": "#1b1b1b",
+                    "outline-variant": "#c6c6c6",
+                    "secondary-container": "#d4d4d4",
+                    "surface-dim": "#dadada",
+                    "tertiary": "#3c3b3b",
+                    "on-tertiary-container": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface": "#f9f9f9",
+                    "on-secondary": "#ffffff",
+                    "primary-container": "#711e00",
+                    "surface-container": "#eeeeee",
+                    "outline": "#777777",
+                    "surface-container-highest": "#e2e2e2",
+                    "tertiary-fixed-dim": "#474746",
+                    "background": "#f9f9f9",
+                    "inverse-primary": "#ffb59e",
+                    "on-primary-container": "#ffffff",
+                    "surface-container-low": "#f3f3f3",
+                    "on-surface": "#1b1b1b",
+                    "primary-fixed-dim": "#842500",
+                    "surface-bright": "#f9f9f9",
+                    "inverse-on-surface": "#f1f1f1",
+                    "secondary-fixed": "#c6c6c6",
+                    "on-primary": "#ffdbd0",
+                    "secondary-fixed-dim": "#ababab",
+                    "secondary": "#5e5e5e",
+                    "primary": "#000000",
+                    "surface-container-high": "#e8e8e8",
+                    "on-error-container": "#410002",
+                    "tertiary-fixed": "#5f5e5e",
+                    "on-tertiary": "#e5e2e1",
+                    "tertiary-container": "#757474",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#ffffff",
+                    "on-secondary-container": "#1b1b1b",
+                    "error": "#ba1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .magnetic-effect:hover {
+            transform: scale(1.05);
+        }
+        .no-line-rule {
+            border: none !important;
+        }
+        .tonal-layering {
+            transition: background-color 0.4s cubic-bezier(0.2, 0, 0, 1);
+        }
+        .stagger-1 { animation-delay: 0.1s; }
+        .stagger-2 { animation-delay: 0.2s; }
+        .stagger-3 { animation-delay: 0.3s; }
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: #f9f9f9; }
+        ::-webkit-scrollbar-thumb { background: #ad3300; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl flex justify-between items-center px-12 py-6 max-w-[1920px] mx-auto shadow-[0_20px_40px_rgba(0,0,0,0.04)]">
+<div class="text-2xl font-black tracking-tighter text-black uppercase">MONOLITH</div>
+<div class="hidden md:flex gap-12 items-center">
+<a class="font-manrope tracking-tight text-body-large text-black opacity-80 hover:scale-105 hover:text-[#ad3300] transition-all duration-300 magnetic-effect cursor-pointer" href="#">Gallery</a>
+<a class="font-manrope tracking-tight text-body-large text-black opacity-80 hover:scale-105 hover:text-[#ad3300] transition-all duration-300 magnetic-effect cursor-pointer" href="#">Philosophy</a>
+<a class="font-manrope tracking-tight text-body-large text-black opacity-80 hover:scale-105 hover:text-[#ad3300] transition-all duration-300 magnetic-effect cursor-pointer" href="#">Studio</a>
+<a class="font-manrope tracking-tight text-body-large text-black opacity-80 hover:scale-105 hover:text-[#ad3300] transition-all duration-300 magnetic-effect cursor-pointer" href="#">Archives</a>
+</div>
+<button class="bg-primary-fixed text-white px-8 py-3 rounded-full font-manrope font-bold tracking-tight hover:scale-105 transition-all duration-300 shadow-xl shadow-primary-container/20">
+            Inquire
+        </button>
+</nav>
+<main class="pt-32 min-h-screen">
+<!-- Hero Section -->
+<section class="px-12 mb-24 max-w-[1920px] mx-auto grid grid-cols-12">
+<div class="col-span-12 lg:col-span-8">
+<h1 class="text-[clamp(4rem,10vw,8rem)] font-black tracking-tighter leading-[0.85] uppercase mb-8">
+                    Build the<br/><span class="text-primary-fixed">Future</span>
+</h1>
+<p class="text-xl max-w-xl text-on-surface-variant font-light leading-relaxed">
+                    Reserve a session with our architectural strategists. Precision-guided consultation for ambitious structures and digital monoliths.
+                </p>
+</div>
+</section>
+<!-- Dynamic Scheduling Interface -->
+<section class="px-12 mb-32 max-w-[1920px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-16">
+<!-- Left Column: Calendar UI -->
+<div class="col-span-1 md:col-span-6 lg:col-span-5 bg-surface-container-low p-12 rounded-xl">
+<div class="flex justify-between items-center mb-12">
+<h2 class="text-label-small uppercase tracking-[0.2em] font-bold text-on-surface-variant">Select Date</h2>
+<div class="flex gap-4">
+<span class="material-symbols-outlined cursor-pointer hover:text-primary-fixed transition-colors">chevron_left</span>
+<span class="font-bold tracking-tight">OCTOBER 2024</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-primary-fixed transition-colors">chevron_right</span>
+</div>
+</div>
+<div class="grid grid-cols-7 gap-2 mb-8 text-center text-label-small font-black opacity-30">
+<div>S</div><div>M</div><div>T</div><div>W</div><div>T</div><div>F</div><div>S</div>
+</div>
+<div class="grid grid-cols-7 gap-2">
+<!-- Empty states for alignment -->
+<div class="aspect-square"></div><div class="aspect-square"></div>
+<!-- Days -->
+<button class="aspect-square flex items-center justify-center text-body-large hover:bg-surface-container-highest rounded-full transition-all">1</button>
+<button class="aspect-square flex items-center justify-center text-body-large hover:bg-surface-container-highest rounded-full transition-all">2</button>
+<button class="aspect-square flex items-center justify-center text-body-large hover:bg-surface-container-highest rounded-full transition-all">3</button>
+<button class="aspect-square flex items-center justify-center text-body-large hover:bg-surface-container-highest rounded-full transition-all">4</button>
+<button class="aspect-square flex items-center justify-center text-body-large hover:bg-surface-container-highest rounded-full transition-all">5</button>
+<button class="aspect-square flex items-center justify-center text-body-large hover:bg-surface-container-highest rounded-full transition-all">6</button>
+<button class="aspect-square flex items-center justify-center text-body-large hover:bg-surface-container-highest rounded-full transition-all">7</button>
+<button class="aspect-square flex items-center justify-center text-body-large hover:bg-surface-container-highest rounded-full transition-all">8</button>
+<button class="aspect-square flex items-center justify-center text-body-large hover:bg-surface-container-highest rounded-full transition-all">9</button>
+<button class="aspect-square flex items-center justify-center text-body-large hover:bg-surface-container-highest rounded-full transition-all">10</button>
+<button class="aspect-square flex items-center justify-center text-body-large bg-primary-fixed text-white font-bold rounded-full shadow-lg shadow-primary-container/30">11</button>
+<button class="aspect-square flex items-center justify-center text-body-large hover:bg-surface-container-highest rounded-full transition-all">12</button>
+<button class="aspect-square flex items-center justify-center text-body-large hover:bg-surface-container-highest rounded-full transition-all">13</button>
+<button class="aspect-square flex items-center justify-center text-body-large hover:bg-surface-container-highest rounded-full transition-all">14</button>
+<button class="aspect-square flex items-center justify-center text-body-large hover:bg-surface-container-highest rounded-full transition-all">15</button>
+</div>
+<div class="mt-12 pt-12 border-t border-outline-variant/20">
+<h3 class="text-label-small uppercase tracking-[0.2em] font-bold text-on-surface-variant mb-6">Available Slots</h3>
+<div class="grid grid-cols-2 gap-4">
+<button class="py-4 px-6 bg-surface-container-highest rounded-xl text-left border-l-4 border-primary-fixed font-bold tracking-tight">09:00 AM</button>
+<button class="py-4 px-6 bg-surface-container-low hover:bg-surface-container-highest rounded-xl text-left transition-all opacity-60">11:30 AM</button>
+<button class="py-4 px-6 bg-surface-container-low hover:bg-surface-container-highest rounded-xl text-left transition-all opacity-60">02:00 PM</button>
+<button class="py-4 px-6 bg-surface-container-low hover:bg-surface-container-highest rounded-xl text-left transition-all opacity-60">04:30 PM</button>
+</div>
+</div>
+</div>
+<!-- Right Column: Information Form -->
+<div class="col-span-1 md:col-span-6 lg:col-span-7 flex flex-col justify-center">
+<form class="space-y-12">
+<div class="group relative">
+<label class="text-label-small uppercase tracking-[0.2em] font-bold text-on-surface-variant mb-2 block">Full Name</label>
+<input class="w-full bg-transparent border-0 border-b-2 border-outline-variant/30 py-4 focus:ring-0 focus:border-primary-fixed text-2xl font-light placeholder:text-on-surface-variant/20 transition-all duration-500 outline-none" placeholder="Johnathan Sterling" type="text"/>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+<div class="group relative">
+<label class="text-label-small uppercase tracking-[0.2em] font-bold text-on-surface-variant mb-2 block">Email Address</label>
+<input class="w-full bg-transparent border-0 border-b-2 border-outline-variant/30 py-4 focus:ring-0 focus:border-primary-fixed text-2xl font-light placeholder:text-on-surface-variant/20 transition-all duration-500 outline-none" placeholder="j.sterling@monolith.com" type="email"/>
+</div>
+<div class="group relative">
+<label class="text-label-small uppercase tracking-[0.2em] font-bold text-on-surface-variant mb-2 block">Company</label>
+<input class="w-full bg-transparent border-0 border-b-2 border-outline-variant/30 py-4 focus:ring-0 focus:border-primary-fixed text-2xl font-light placeholder:text-on-surface-variant/20 transition-all duration-500 outline-none" placeholder="Global Systems" type="text"/>
+</div>
+</div>
+<div class="group relative">
+<label class="text-label-small uppercase tracking-[0.2em] font-bold text-on-surface-variant mb-2 block">Project Brief</label>
+<textarea class="w-full bg-transparent border-0 border-b-2 border-outline-variant/30 py-4 focus:ring-0 focus:border-primary-fixed text-2xl font-light placeholder:text-on-surface-variant/20 transition-all duration-500 outline-none resize-none" placeholder="Tell us about the monolith you want to build..." rows="3"></textarea>
+</div>
+<div class="pt-8">
+<button class="w-full md:w-auto bg-primary-fixed text-white px-16 py-6 rounded-full text-xl font-bold tracking-tight hover:scale-105 transition-all duration-500 shadow-2xl shadow-primary-container/40 flex items-center justify-center gap-4 group" type="submit">
+                                Confirm Appointment
+                                <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- Visual Element -->
+<section class="w-full h-[614px] relative overflow-hidden mb-32 px-12">
+<div class="w-full h-full rounded-xl overflow-hidden grayscale contrast-125">
+<img class="w-full h-full object-cover" data-alt="dramatic architectural shot of a modern skyscraper's sharp concrete angles against a high-contrast sky with deep shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzA2aKK80RG-dm29YE_F2lkxhMxlTQ01G8di8PYg5R-h5zbOi78RlYKh-u_4Muu5-Ce_XsCLKMUS-5s6x7NR0oEEGrDvCbQGPMZfEvYcdYT9YkIQsHMbDh8ahQptsz7J9qutko3kOclE-W2K3DVtfbwN_YGAcbc7LJbrySK5kvt5tdLEcvZ65Pp0Utah7ueN2r2Zu1hnC7L2Bxrvtf_XZVe-qUURbbDubi0PVQpBK63NPFtq2on3yo9USmLWVWXQ-9Kmf9CLWvtUWK"/>
+</div>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<span class="text-[15vw] font-black text-white mix-blend-difference tracking-tighter uppercase">Studio</span>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-24 pb-12 bg-surface-container-low">
+<div class="grid grid-cols-12 gap-8 px-12 max-w-[1920px] mx-auto">
+<div class="col-span-12 lg:col-span-6">
+<div class="text-4xl font-black text-black mb-8 uppercase tracking-tighter">MONOLITH</div>
+<p class="max-w-md text-on-surface-variant mb-12">Building the impossible requires precise coordination. Our studio is open for visionaries.</p>
+</div>
+<div class="col-span-12 lg:col-span-6 grid grid-cols-2 md:grid-cols-4 gap-8">
+<div class="flex flex-col gap-4">
+<span class="text-label-small uppercase tracking-[0.1em] font-bold text-primary-fixed">Network</span>
+<a class="font-manrope text-label-small uppercase tracking-[0.1em] text-black opacity-60 hover:opacity-100 hover:text-primary-fixed transition-opacity" href="#">Instagram</a>
+<a class="font-manrope text-label-small uppercase tracking-[0.1em] text-black opacity-60 hover:opacity-100 hover:text-primary-fixed transition-opacity" href="#">LinkedIn</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-label-small uppercase tracking-[0.1em] font-bold text-primary-fixed">Legal</span>
+<a class="font-manrope text-label-small uppercase tracking-[0.1em] text-black opacity-60 hover:opacity-100 hover:text-primary-fixed transition-opacity" href="#">Terms</a>
+<a class="font-manrope text-label-small uppercase tracking-[0.1em] text-black opacity-60 hover:opacity-100 hover:text-primary-fixed transition-opacity" href="#">Privacy</a>
+</div>
+</div>
+<div class="col-span-12 pt-12 border-t border-outline-variant/10">
+<p class="font-manrope text-label-small uppercase tracking-[0.1em] opacity-40">© 2024 THE MONOLITH. ARCHITECTURAL PRECISION.</p>
+</div>
+</div>
+</footer>
+</body></html>
